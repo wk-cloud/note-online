@@ -2,7 +2,7 @@
 
 `declare` 在 TypeScript 里的核心作用是：**告诉编译器“这个变量/函数/类/模块在运行时已经存在，你只需要做类型检查，不要生成任何 JavaScript 代码”**。它声明的是一种“环境声明 / ambient declaration”。
 
-## 主要作用
+## 1. 主要作用
 
 1. **只声明类型，不生成运行时代码**
 
@@ -61,14 +61,14 @@
    }
    ```
 
-## 常见使用位置
+## 2. 常见使用位置
 
 `declare` 最常见于 `.d.ts` 声明文件中，但也可以直接写在 `.ts` 文件里。
 
 - 在 `.d.ts` 中，`interface`、`type` 本身就不生成 JS，通常不需要 `declare`。
 - 但 `const`、`let`、`function`、`class`、`namespace`、`module` 等值声明通常要加 `declare`。
 
-## 注意点
+## 3. 注意点
 
 - `declare` 声明的变量不能初始化：
   ```ts
