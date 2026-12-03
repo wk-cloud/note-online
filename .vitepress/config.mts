@@ -75,6 +75,23 @@ export default defineConfig({
               link: '/notes/frontend/vue/vue-performance-optimization.md'
             }
           ]
+        },
+        {
+          text: 'uni-app',
+          items: [
+            {
+              text: 'uni-app页面标签与H5标签对应',
+              link: '/notes/frontend/uni-app/uni-app-html-tag-mapping.md'
+            },
+            {
+              text: 'rpx与px单位区别',
+              link: '/notes/frontend/uni-app/uni-app-rpx-vs-px-units.md'
+            },
+            {
+              text: 'ADB无线真机调试',
+              link: '/notes/frontend/uni-app/adb-wireless-debug-uni-app.md'
+            }
+          ]
         }
       ],
       '/notes/engineering/': [
