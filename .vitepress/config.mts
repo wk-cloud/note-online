@@ -19,8 +19,8 @@ export default defineConfig({
       { text: '后端', link: '/notes/backend/java/' },
       { text: '前端', link: '/notes/frontend/html/' },
       { text: '开发工具', link: '/notes/dev-tools/vscode/vscode-live-server-lan-access.md' },
-      { text: '工程化', link: '/notes/engineering/git/' },
-      { text: '运维', link: '/notes/dev-ops/linux/' },
+      { text: '工程化', link: '/notes/engineering/git/git-01-overview.md' },
+      { text: '运维', link: '/notes/dev-ops/linux/linux-01-overview.md' },
       // {
       //   text: '示例',
       //   link: '/notes/example/markdown-examples'
@@ -92,19 +92,19 @@ export default defineConfig({
           items: [
             {
               text: '第一章：快速入门',
-              link: '/notes/frontend/ts/ts-quick-start.md'
+              link: '/notes/frontend/ts/ts-01-quick-start.md'
             },
             {
               text: '第二章：面向对象编程',
-              link: '/notes/frontend/ts/ts-oop.md'
+              link: '/notes/frontend/ts/ts-02-oop.md'
             },
             {
               text: '第三章：高级特性',
-              link: '/notes/frontend/ts/ts-advanced.md'
+              link: '/notes/frontend/ts/ts-03-advanced.md'
             },
             {
               text: '第四章：常见问题',
-              link: '/notes/frontend/ts/ts-faq.md'
+              link: '/notes/frontend/ts/ts-04-faq.md'
             },
             {
               text: 'declare关键字',
@@ -144,7 +144,7 @@ export default defineConfig({
           text: 'VsCode',
           items: [
             {
-              text: 'LiveServer',
+              text: 'LiveServer设置局域网访问',
               link: '/notes/dev-tools/vscode/vscode-live-server-lan-access.md'
             }
           ]
@@ -156,43 +156,51 @@ export default defineConfig({
           items: [
             {
               text: '第一章：Git概述',
-              link: '/notes/engineering/git/git-overview.md'
+              link: '/notes/engineering/git/git-01-overview.md'
             },
             {
               text: '第二章：Git安装与配置',
-              link: '/notes/engineering/git/git-install.md'
+              link: '/notes/engineering/git/git-02-install.md'
             },
             {
               text: '第三章：Git常用命令',
-              link: '/notes/engineering/git/git-command.md'
+              link: '/notes/engineering/git/git-03-command.md'
             },
             {
               text: '第四章：Git分支管理',
-              link: '/notes/engineering/git/git-branch.md'
+              link: '/notes/engineering/git/git-04-branch.md'
             },
             {
               text: '第五章：Git团队协作机制',
-              link: '/notes/engineering/git/git-team.md'
+              link: '/notes/engineering/git/git-05-team.md'
             },
             {
               text: '第六章：Github操作',
-              link: '/notes/engineering/git/git-github.md'
+              link: '/notes/engineering/git/git-06-github.md'
             },
             {
               text: '第七章：IDEA集成 Git',
-              link: '/notes/engineering/git/git-idea.md'
+              link: '/notes/engineering/git/git-07-idea.md'
             },
             {
               text: '第八章：IDEA集成Github',
-              link: '/notes/engineering/git/git-idea-github.md'
+              link: '/notes/engineering/git/git-08-idea-github.md'
             },
             {
               text: '第九章：Gitee操作',
-              link: '/notes/engineering/git/git-gitee.md'
+              link: '/notes/engineering/git/git-09-gitee.md'
             },
             {
               text: '第十章：GitLab操作',
-              link: '/notes/engineering/git/git-gitlab.md'
+              link: '/notes/engineering/git/git-10-gitlab.md'
+            },
+            {
+              text: 'Git分支工作流指南',
+              link: '/notes/engineering/git/git-branch-workflow-guide.md'
+            },
+            {
+              text: 'Git跨功能分支修复Bug指南',
+              link: '/notes/engineering/git/git-cross-feature-bugfix-guide.md'
             }
           ]
         },
@@ -225,91 +233,91 @@ export default defineConfig({
           items: [
             {
               text: '第一章：Linux入门',
-              link: '/notes/dev-ops/linux/linux-overview.md'
+              link: '/notes/dev-ops/linux/linux-01-overview.md'
             },
             {
               text: '第二章：VM 与 Linux 的安装',
-              link: '/notes/dev-ops/linux/linux-and-vm-install.md'
+              link: '/notes/dev-ops/linux/linux-02-linux-and-vm-install.md'
             },
             {
               text: '第三章：Linux文件与目录结构',
-              link: '/notes/dev-ops/linux/linux-file-and-directory.md'
+              link: '/notes/dev-ops/linux/linux-03-file-and-directory.md'
             },
             {
               text: '第四章：VI/VIM 编辑器',
-              link: '/notes/dev-ops/linux/linux-vim.md'
+              link: '/notes/dev-ops/linux/linux-04-vim.md'
             },
             {
               text: '第五章：网络配置',
-              link: '/notes/dev-ops/linux/linux-network-config.md'
+              link: '/notes/dev-ops/linux/linux-05-network-config.md'
             },
             {
               text: '第六章：系统管理',
-              link: '/notes/dev-ops/linux/linux-system-management.md'
+              link: '/notes/dev-ops/linux/linux-06-system-management.md'
             },
             {
               text: '第七章：常用基本命令',
-              link: '/notes/dev-ops/linux/linux-common-command.md'
+              link: '/notes/dev-ops/linux/linux-07-common-command.md'
             },
             {
               text: '第八章：软件包管理',
-              link: '/notes/dev-ops/linux/linux-software-package.md'
+              link: '/notes/dev-ops/linux/linux-08-software-package.md'
             },
             {
               text: '第九章：克隆虚拟机',
-              link: '/notes/dev-ops/linux/linux-clone-vm.md'
+              link: '/notes/dev-ops/linux/linux-09-clone-vm.md'
             },
             {
               text: '第十章：常见错误及解决方案',
-              link: '/notes/dev-ops/linux/linux-common-error.md'
+              link: '/notes/dev-ops/linux/linux-10-common-error.md'
             },
             {
               text: '第十一章：企业真实面试题',
-              link: '/notes/dev-ops/linux/linux-interview-questions.md'
+              link: '/notes/dev-ops/linux/linux-11-interview-questions.md'
             },
             {
               text: '第十二章：shell概述',
-              link: '/notes/dev-ops/linux/linux-shell-overview.md'
+              link: '/notes/dev-ops/linux/linux-12-shell-overview.md'
             },
             {
               text: '第十三章：shell脚本入门',
-              link: '/notes/dev-ops/linux/linux-shell-script.md'
+              link: '/notes/dev-ops/linux/linux-13-shell-script.md'
             },
             {
               text: '第十四章：变量',
-              link: '/notes/dev-ops/linux/linux-shell-variable.md'
+              link: '/notes/dev-ops/linux/linux-14-shell-variable.md'
             },
             {
               text: '第十五章：运算符',
-              link: '/notes/dev-ops/linux/linux-shell-operator.md'
+              link: '/notes/dev-ops/linux/linux-15-shell-operator.md'
             },
             {
               text: '第十六章：条件判断',
-              link: '/notes/dev-ops/linux/linux-shell-condition.md'
+              link: '/notes/dev-ops/linux/linux-16-shell-condition.md'
             },
             {
               text: '第十七章：流程控制',
-              link: '/notes/dev-ops/linux/linux-shell-flow-control.md'
+              link: '/notes/dev-ops/linux/linux-17-shell-flow-control.md'
             },
             {
               text: '第十八章：read读取控制台输入',
-              link: '/notes/dev-ops/linux/linux-shell-read.md'
+              link: '/notes/dev-ops/linux/linux-18-shell-read.md'
             },
             {
               text: '第十九章：函数',
-              link: '/notes/dev-ops/linux/linux-shell-function.md'
+              link: '/notes/dev-ops/linux/linux-19-shell-function.md'
             },
             {
               text: '第二十章：正则表达式',
-              link: '/notes/dev-ops/linux/linux-shell-regex.md'
+              link: '/notes/dev-ops/linux/linux-20-shell-regex.md'
             },
             {
               text: '第二十一章：文本处理工具',
-              link: '/notes/dev-ops/linux/linux-shell-text-processing.md'
+              link: '/notes/dev-ops/linux/linux-21-shell-text-processing.md'
             },
             {
               text: '第二十二章：综合应用案例',
-              link: '/notes/dev-ops/linux/linux-shell-case.md'
+              link: '/notes/dev-ops/linux/linux-22-shell-case.md'
             },
             {
               text: 'clear_watch日志清理工具',
@@ -323,39 +331,39 @@ export default defineConfig({
           items: [
             {
               text: '第一章：Nginx简介',
-              link: '/notes/dev-ops/nginx/nginx-overview.md'
+              link: '/notes/dev-ops/nginx/nginx-01-overview.md'
             },
             {
               text: '第二章：Nginx安装',
-              link: '/notes/dev-ops/nginx/nginx-install.md'
+              link: '/notes/dev-ops/nginx/nginx-02-install.md'
             },
             {
               text: '第三章：Nginx常用命令',
-              link: '/notes/dev-ops/nginx/nginx-common-command.md'
+              link: '/notes/dev-ops/nginx/nginx-03-common-command.md'
             },
             {
               text: '第四章：Nginx配置文件',
-              link: '/notes/dev-ops/nginx/nginx-config.md'
+              link: '/notes/dev-ops/nginx/nginx-04-config.md'
             },
             {
               text: '第五章：Nginx反向代理',
-              link: '/notes/dev-ops/nginx/nginx-reverse-proxy.md'
+              link: '/notes/dev-ops/nginx/nginx-05-reverse-proxy.md'
             },
             {
               text: '第六章：Nginx负载均衡',
-              link: '/notes/dev-ops/nginx/nginx-load-balancing.md'
+              link: '/notes/dev-ops/nginx/nginx-06-load-balancing.md'
             },
             {
               text: '第七章：Nginx动静分离',
-              link: '/notes/dev-ops/nginx/nginx-separation.md'
+              link: '/notes/dev-ops/nginx/nginx-07-separation.md'
             },
             {
               text: '第八章：Nginx高可用集群',
-              link: '/notes/dev-ops/nginx/nginx-high-availability.md'
+              link: '/notes/dev-ops/nginx/nginx-08-high-availability.md'
             },
             {
               text: '第九章：Nginx原理',
-              link: '/notes/dev-ops/nginx/nginx-principle.md'
+              link: '/notes/dev-ops/nginx/nginx-09-principle.md'
             }
           ]
         },
