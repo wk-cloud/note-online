@@ -18,6 +18,7 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '后端', link: '/notes/backend/java/' },
       { text: '前端', link: '/notes/frontend/html/' },
+      { text: '开发工具', link: '/notes/dev-tools/vscode/vscode-live-server-lan-access.md' },
       { text: '工程化', link: '/notes/engineering/git/' },
       { text: '运维', link: '/notes/dev-ops/linux/' },
       // {
@@ -27,8 +28,52 @@ export default defineConfig({
     ],
     sidebar: {
       '/notes/backend/': [
-        { text: 'Java基础', link: '/notes/backend/java/' },
-        { text: 'Python基础', link: '/notes/backend/python/' },
+        {
+          text: 'Java基础',
+          items: [
+            {
+              text: 'Java抽象类',
+              link: '/notes/backend/java/java-abstract-class.md'
+            }
+          ]
+        },
+        {
+          text: 'Python基础',
+          items: [
+            {
+              text: '第一章：必备基础知识',
+              link: '/notes/backend/python/python-01-computer-fundamentals.md'
+            },
+            {
+              text: '第二章：初识Python',
+              link: '/notes/backend/python/python-02-getting-started-with-python.md'
+            },
+            {
+              text: '第三章：Python核心基础',
+              link: '/notes/backend/python/python-03-python-core-basics.md'
+            },
+            {
+              text: '第四章：Python流程控制语句',
+              link: '/notes/backend/python/python-04-flow-control.md'
+            },
+            {
+              text: '第五章：Python函数',
+              link: '/notes/backend/python/python-05-functions.md'
+            },
+            {
+              text: '第六章：数据容器',
+              link: '/notes/backend/python/python-06-data-containers.md'
+            },
+            {
+              text: '第七章：面向对象',
+              link: '/notes/backend/python/python-07-object-oriented-programming.md'
+            },
+            {
+              text: '第八章：函数进阶',
+              link: '/notes/backend/python/python-08-advanced-functions.md'
+            }
+          ]
+        },
       ],
       '/notes/frontend/': [
         { text: 'HTML', link: '/notes/frontend/html/' },
@@ -89,7 +134,18 @@ export default defineConfig({
             },
             {
               text: 'ADB无线真机调试',
-              link: '/notes/frontend/uni-app/adb-wireless-debug-uni-app.md'
+              link: '/notes/frontend/uni-app/uni-app-adb-wireless-debug.md'
+            }
+          ]
+        }
+      ],
+      '/notes/dev-tools/': [
+        {
+          text: 'VsCode',
+          items: [
+            {
+              text: 'LiveServer',
+              link: '/notes/dev-tools/vscode/vscode-live-server-lan-access.md'
             }
           ]
         }
